@@ -1,0 +1,18 @@
+# Time Intelligence (TI)
+### An Experimental Self-Organizing Temporal Neural Architecture
+
+Time Intelligence is an experimental approach to artificial intelligence that investigates temporal relationships, dynamic neuron formation, and incremental learning.
+
+The current implementation, the Adaptive Trace-Chain Network, uses multiple decaying temporal traces, dynamically generated internal representations, and feedback-driven learning to classify temporal events without pretraining.
+
+Initial comparative experiments across 100 random seeds demonstrated:
+
+- Up to 100% classification accuracy on non-overlapping temporal distributions.
+- Competitive performance against conventional temporal classifiers.
+- Promising initial learning efficiency.
+- Approximately 31–75% fewer internal centers than the tested fixed radial-basis-function network.
+- Robust performance under substantial timing variation.
+
+Overall statistical superiority has not yet been established. Current research focuses on adaptive network growth, computational efficiency, continual learning, and complex temporal sequence processing.
+
+This project is published to encourage independent replication, scientific criticism, experimentation, and collaboration.
